@@ -1,1 +1,4 @@
 Linia 1: początek
+Linia 2: dodana w feature/A (commit 1)
+Linia 3: ważna zmiana w feature/A (commit 2)
+
